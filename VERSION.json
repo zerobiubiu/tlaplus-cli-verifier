@@ -1,0 +1,17 @@
+{
+  "skill": {
+    "name": "tlaplus-cli-verifier",
+    "version": "1.1.0",
+    "adapted_from": "tlaplus/AgentSkills",
+    "design": "language-agnostic project-agnostic formal execution-logic verification"
+  },
+  "tla2tools": {
+    "file": "tools/tla2tools.jar",
+    "git_tag": "v1.7.4",
+    "implementation_version": "2.0 2024-08-08",
+    "sha256": "936a262061c914694dfd669a543be24573c45d5aa0ff20a8b96b23d01e050e88"
+  },
+  "runtime": {
+    "java_minimum": 11
+  }
+}

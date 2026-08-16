@@ -1,0 +1,9 @@
+# 自检 / 验证产物（本 skill 用自己验证自己时产生的临时模型）
+.formal/
+
+# TLC 运行时生成的指纹缓存与状态目录（.st / .fp），可随时重建
+**/states/
+
+# Java/Maven 常见临时物
+*.class
+*.log
